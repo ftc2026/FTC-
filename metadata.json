@@ -1,0 +1,6 @@
+{
+  "name": "Future Tech ISP",
+  "description": "An intuitive self-service app for your Future Tech Communication internet connection. Secure bill payments, package switches, live support chat, ping/latency tests, and real-time network statuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
